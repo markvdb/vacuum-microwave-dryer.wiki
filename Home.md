@@ -6,4 +6,30 @@
 - Vacuum-assisted microwave drying characteristics of green bell pepper, http://dx.doi.org/10.7455/ijfs/6.1.2017.a7
 - A fast drying method for the production of salted-and-dried meat, https://www.scielo.br/j/cta/a/xkN9TCFct3bt8T3CJK9QsJs/
 
-# Parts
+# bom
+- microwave
+  - preferably no turntable, with ceramic bottom plate: less moving parts = easier
+- condenser
+  - preferably stainless steel & copper
+  - preferably Graham or Dimroth, see https://en.wikipedia.org/wiki/Condenser_(laboratory)#Modern_condensers
+- chiller
+  - dimensioning?
+- vacuum pump
+ - preferably oilless
+ - dimensioning?
+- 2l microwave safe glass bowl
+- stretchable silicone bowl cover
+- piping/tubing
+  - dimensioning?
+- heat sensor
+- weight sensor
+- temperature sensor (ds18b20? bme280?)
+- embedded controller: esp32, banana pi or raspberry pi
+- embedded controller user interface: non-touch screen wuth keypad, or touch screen
+- heatshrink tubing
+
+# tools
+- soldering iron
+- cordless drill
+- screwdriver
+- microwave radiation measure
