@@ -17,13 +17,18 @@
 - vacuum pump
  - preferably oilless
  - dimensioning?
+ - reuse existing compressor?
 - 2l microwave safe glass bowl
 - stretchable silicone bowl cover
-- piping/tubing
+  - avoid collapse on vacuum
+- tubing
+  - food grade silicone tubing, de: Silikonchlauch lebensmitteltauglich
   - dimensioning?
+  - avoid collapse on vacuum
 - heat sensor
 - weight sensor
 - temperature sensor (ds18b20? bme280?)
+- pressure sensor
 - embedded controller: esp32, banana pi or raspberry pi
 - embedded controller user interface: non-touch screen wuth keypad, or touch screen
 - heatshrink tubing
