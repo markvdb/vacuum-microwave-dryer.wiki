@@ -41,3 +41,4 @@
 - cordless drill
 - screwdriver
 - microwave radiation measure
+- food moisture meter
