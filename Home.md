@@ -19,12 +19,15 @@
  - preferably oilless
  - dimensioning?
  - reuse existing compressor?
-- >=2l microwave safe glass bowl
-- silicone gasket
-  - for use between bowl and lid
+- 2l+ microwave safe glass bowl
 - round bowl lid
   - solid glass or food grade microwave resistant
   - flat
+- ptfe fitting
+  - connects tubing to lid
+- silicone gaskets
+  - for use between bowl and lid
+  - for use between lid and ptfe fitting
 - tubing
   - food grade silicone, de: Silikonchlauch lebensmitteltauglich
   - dimensioning?
