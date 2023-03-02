@@ -12,6 +12,7 @@
   - no turntable: ohne Drehteller, zonder draaiplateau 
   - examples:
     - Casio M 20 Cube Ceramic 20l, 114.61€ amazon warehouse
+    - Cecotec ProClean 3040 20l, 92.60€ amazon warehouse
     - Medion MD10744 20l, 96.02€ amazon warehouse
     - Severin MW7761, 
     - Sharp RAS202FI, 
