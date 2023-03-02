@@ -9,8 +9,11 @@
 # bom
 - flatbed microwave
   - ceramic bottom plate
-  - no turntable
-  - example: Sharp RAS202FI, EAN 4974019172361
+  - no turntable: ohne Drehteller, zonder draaiplateau 
+  - examples:
+    - Sharp RAS202FI, EAN 4974019172361
+    - Severin MW7761, EAN 
+    - Sharp QS204AEB (20/25/30l), EAN ?
 - condenser
   - preferably stainless steel & copper
   - preferably Graham or Dimroth, see https://en.wikipedia.org/wiki/Condenser_(laboratory)#Modern_condensers
