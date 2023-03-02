@@ -12,8 +12,9 @@
   - no turntable: ohne Drehteller, zonder draaiplateau 
   - examples:
     - Casio M 20 Cube Ceramic 20l, 114.61€ amazon warehouse
-    - Sharp RAS202FI, EAN 4974019172361
-    - Severin MW7761, EAN 
+    - Medion MD10744 20l, 96.02€ amazon warehouse
+    - Severin MW7761, 
+    - Sharp RAS202FI, 
     - Sharp QS204AEB 20l, 99.30€ amazon warehouse
     - Sharp QS254AEB 25l, 139.83€ amazon warehouse
     - Sharp QS302AEB 30l, 236.61€ amazon warehouse
