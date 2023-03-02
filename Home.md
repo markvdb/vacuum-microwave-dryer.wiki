@@ -23,14 +23,16 @@
 - bowl lid
   - solid glass or food grade microwave resistant
   - flat
-- ptfe fitting
-  - connects tubing to lid
+- straight angle ptfe fitting
+  - food grade
+  - connects to tubing inside microwave
 - silicone gaskets
   - for use between bowl and lid
   - for use between lid and ptfe fitting
 - tubing
   - food grade silicone, de: Silikonchlauch lebensmitteltauglich
   - dimensioning?
+- metal tube clamps
 - heat sensor
 - weight sensor
 - temperature sensor (ds18b20? bme280?)
