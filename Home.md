@@ -15,8 +15,8 @@
     - Sharp RAS202FI, EAN 4974019172361
     - Severin MW7761, EAN 
     - Sharp QS204AEB 20l, 99.30€ amazon warehouse
-    - Sharp QS204AEB 25l, 139.83€ amazon warehouse
-    - Sharp QS204AEB 30l, 236.61€ amazon warehouse
+    - Sharp QS254AEB 25l, 139.83€ amazon warehouse
+    - Sharp QS302AEB 30l, 236.61€ amazon warehouse
 - condenser
   - preferably stainless steel & copper
   - preferably Graham or Dimroth, see https://en.wikipedia.org/wiki/Condenser_(laboratory)#Modern_condensers
