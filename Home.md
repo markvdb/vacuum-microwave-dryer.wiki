@@ -19,8 +19,12 @@
  - dimensioning?
  - reuse existing compressor?
 - 2l microwave safe glass bowl
-- stretchable silicone bowl cover
-  - avoid collapse on vacuum
+- silicone gasket
+  - for use between bowl and lid
+- bowl lid
+  - solid glass or food grade microwave resistant
+  - flat
+  - round 
 - tubing
   - food grade silicone tubing, de: Silikonchlauch lebensmitteltauglich
   - dimensioning?
