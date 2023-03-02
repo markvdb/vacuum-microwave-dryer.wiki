@@ -10,6 +10,7 @@
 - flatbed microwave
   - ceramic bottom plate
   - no turntable
+  - example: Sharp RAS202FI, EAN 4974019172361
 - condenser
   - preferably stainless steel & copper
   - preferably Graham or Dimroth, see https://en.wikipedia.org/wiki/Condenser_(laboratory)#Modern_condensers
