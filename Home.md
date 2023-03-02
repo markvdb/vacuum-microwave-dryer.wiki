@@ -40,5 +40,10 @@
 - soldering iron
 - cordless drill
 - screwdriver
-- microwave radiation measure
+- (optional) microwave radiation measure
+- (optional) thermometer gun
 - food moisture meter
+
+# faq
+### Avoiding microwave radiation escaping
+The hole in microwave wall is within tolerance according to the research paper. It's a metal cylinder that protrudes about 4 cm on the back of the oven (for extra attenuation). It's way below the wavelength. Check the hole with a microwave radiation measure or put organic material in front of it and measure temperature delta.
