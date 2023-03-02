@@ -14,6 +14,7 @@
     - Casio M 20 Cube Ceramic 20l, 114.61€ amazon warehouse
     - Cecotec ProClean 3040 20l, 92.60€ amazon warehouse
     - Medion MD10744 20l, 96.02€ amazon warehouse
+    - Medion MD 10755 20l, 89.95€ medion.de (excluding shipping)
     - Severin MW7761, 
     - Sharp RAS202FI, 
     - Sharp QS204AEB 20l, 99.30€ amazon warehouse
