@@ -16,11 +16,11 @@
 - chiller
   - dimensioning?
 - vacuum pump
- - preferably oilless
- - dimensioning?
- - reuse existing compressor?
+  - preferably oilless
+  - dimensioning?
+  - reuse existing compressor?
 - 2l+ microwave safe glass bowl
-- round bowl lid
+- bowl lid
   - solid glass or food grade microwave resistant
   - flat
 - ptfe fitting
