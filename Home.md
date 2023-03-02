@@ -11,15 +11,17 @@
   - ceramic bottom plate
   - no turntable: ohne Drehteller, zonder draaiplateau 
   - examples:
-    - Casio M 20 Cube Ceramic 20l, 114.61€ amazon warehouse
-    - Cecotec ProClean 3040 20l, 92.60€ amazon warehouse
-    - Medion MD10744 20l, 96.02€ amazon warehouse
-    - Medion MD 10755 20l, 89.95€ medion.de (excluding shipping)
-    - Severin MW7761, 
-    - Sharp RAS202FI, 
-    - Sharp QS204AEB 20l, 99.30€ amazon warehouse
-    - Sharp QS254AEB 25l, 139.83€ amazon warehouse
-    - Sharp QS302AEB 30l, 236.61€ amazon warehouse
+    - Casio M 20 Cube Ceramic 20l, 114.61€ amazon.de warehouse
+    - Medion MD10744 20l, 96.02€ amazon.de warehouse
+    - Severin MW7761 20l, 94.72€ amazon.de warehouse
+    - Severin MW7777 25l, 229.63€ amazon.de warehoue
+    - Sharp RAS202FI 23l, 127.85€ bol.com
+    - Sharp RAS232FI 23l, not available
+    - Sharp R360BK 23l, 155€ bol.com 
+    - Sharp R360S 23l, 168.95€ bol.com
+    - Sharp QS204AEB 20l, 99.30€ amazon.de warehouse
+    - Sharp QS254AEB 25l, 139.83€ amazon.de warehouse
+    - Sharp QS302AEB 30l, 236.61€ amazon.de warehouse
 - condenser
   - preferably stainless steel & copper
   - preferably Graham or Dimroth, see https://en.wikipedia.org/wiki/Condenser_(laboratory)#Modern_condensers
