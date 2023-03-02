@@ -7,8 +7,9 @@
 - A fast drying method for the production of salted-and-dried meat, https://www.scielo.br/j/cta/a/xkN9TCFct3bt8T3CJK9QsJs/
 
 # bom
-- microwave
-  - preferably no turntable, with ceramic bottom plate: less moving parts = easier
+- flatbed microwave
+  - ceramic bottom plate
+  - no turntable
 - condenser
   - preferably stainless steel & copper
   - preferably Graham or Dimroth, see https://en.wikipedia.org/wiki/Condenser_(laboratory)#Modern_condensers
@@ -18,17 +19,15 @@
  - preferably oilless
  - dimensioning?
  - reuse existing compressor?
-- 2l microwave safe glass bowl
+- >=2l microwave safe glass bowl
 - silicone gasket
   - for use between bowl and lid
-- bowl lid
+- round bowl lid
   - solid glass or food grade microwave resistant
   - flat
-  - round 
 - tubing
-  - food grade silicone tubing, de: Silikonchlauch lebensmitteltauglich
+  - food grade silicone, de: Silikonchlauch lebensmitteltauglich
   - dimensioning?
-  - avoid collapse on vacuum
 - heat sensor
 - weight sensor
 - temperature sensor (ds18b20? bme280?)
